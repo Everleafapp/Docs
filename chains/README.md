@@ -1,6 +1,6 @@
 # Chains
 
-Everleaf lists fifteen chains, Solana first. Every chain trades from the same account with its own gas coin. Launching is live on Solana (through Pump.fun) and on ten EVM chains on the Everleaf contracts, deployed December 6, 2026 at the same addresses on every chain. The Leaf Vault factory is deployed on twelve EVM chains; [/vault](https://everleaf-app.xyz/vault) shows where vaults are open.
+Everleaf lists fifteen chains, Solana first. Every chain trades from the same account with its own gas coin. Launching is live on Solana (through Pump.fun) and on ten EVM chains on the Everleaf contracts, deployed in December 2026 at the same addresses on every chain. The Leaf Vault factory is deployed on twelve EVM chains; [/vault](https://everleaf-app.xyz/vault) shows where vaults are open.
 
 | Chain | Gas coin | Launching |
 | --- | --- | --- |

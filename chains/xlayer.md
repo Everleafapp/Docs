@@ -31,7 +31,7 @@ A coin is made on the Everleaf contracts with one of [sixteen launch types](../l
 | Token deployer | [`0x17e92e9AfB389faA8Dd7eC601862D7825112bA61`](https://www.oklink.com/xlayer/address/0x17e92e9AfB389faA8Dd7eC601862D7825112bA61) |
 | Leaf Vault factory | [`0x8a59Bf08A900Cc93e2df97A2Ed43490f5aB96DaF`](https://www.oklink.com/xlayer/address/0x8a59Bf08A900Cc93e2df97A2Ed43490f5aB96DaF) |
 
-Deployed December 6, 2026, source verified on Sourcify. No outside audit yet. The same addresses are used on every chain except the hook, which is per chain.
+Deployed December 2026, source verified on Sourcify. No outside audit yet. The same addresses are used on every chain except the hook, which is per chain.
 
 ## Public RPC endpoints
 

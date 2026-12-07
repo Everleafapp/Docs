@@ -1,12 +1,12 @@
 # Contracts
 
-Three sets of contracts. Only the launch contracts are deployed. **None has had an outside audit yet.**
+Three sets of contracts, all deployed in December 2026. **None has had an outside audit yet.**
 
 | Set | Status |
 | --- | --- |
-| [Launch contracts](#launch-contracts) | Deployed on Elysium (launches live) and BNB Chain (launches coming soon); source verified on Sourcify |
-| [Leaf Vault](#leaf-vault) | Built and tested; fork rehearsals only; not deployed |
-| [LEAF and Funded Agents](#leaf-and-funded-agents) | Built and tested; not deployed |
+| [Launch contracts](#launch-contracts) | Deployed on eleven EVM chains; launches live on ten (Arc held); source verified on Sourcify |
+| [Leaf Vault](#leaf-vault) | Factory deployed on twelve EVM chains; live in beta with a $500 cap per vault enforced by the site |
+| [LEAF and Funded Agents](#leaf-and-funded-agents) | Funded Agents deployed on ten chains and switched off (no tiers, caps at zero); LEAF not launched |
 
 ## Launch contracts
 
@@ -31,21 +31,36 @@ The payout bot can pay a pot only within its type's rule. It cannot touch any di
 
 ### Addresses
 
-Deployed November 2026. Source verified on Sourcify (exact match).
+Deployed December 2026, source verified on Sourcify. The same addresses on every chain, except the hook:
 
-| Contract | Elysium (99901) | BNB Chain (56) |
+| Contract | Address |
+| --- | --- |
+| Factory | `0xD354eDE2C6975F090D5eb020aB29434976e79fb2` |
+| Router | `0x24351333a9CF6709Cc34Fb14C8095e24b41a1894` |
+| Fee vault | `0x6104225FB05Df814560DcAfF9F45d95238864Bcc` |
+| Locker | `0x74b1703225901b8538c03F75201176159657D8FF` |
+| Escrow | `0x90D3E9912f7AE23f37d8E4C3D7b9333083038b9F` |
+| Token deployer | `0x17e92e9AfB389faA8Dd7eC601862D7825112bA61` |
+
+| Chain | Pool | Hook |
 | --- | --- | --- |
-| Factory | `0xa2c7fC6DB0CE4727a442cb27D4D3565437e996D4` | `0xa2c7fC6DB0CE4727a442cb27D4D3565437e996D4` |
-| Router | `0x8D470bC0E99CB76CbBBeDCA24a184b162B585E04` | `0x8D470bC0E99CB76CbBBeDCA24a184b162B585E04` |
-| Fee vault | `0x6Ff9dc9AFEB658E0a333F381F24b62d78a2E9134` | `0x6Ff9dc9AFEB658E0a333F381F24b62d78a2E9134` |
-| Locker | `0x1732E34dDa8F14191579B59B4c55c3363ad8661C` | `0x1732E34dDa8F14191579B59B4c55c3363ad8661C` |
-| Hook | `0x1bfdA8EEBfA7fFF39e36c6797d9D1dbb7216f8ec` | `0x5afCEd15aDAf75ca50ffB93C0fDa0b9a2Ccbc03E` |
+| [Elysium](../chains/elysium.md) (99901) | Uniswap v4 | `0xdD35a07b395Ae5cD8d417D22fc5E2b400143B8EC` |
+| [BNB Chain](../chains/bsc.md) (56) | PancakeSwap Infinity | `0x218B204709514802882292A21d315549A4BCb826` |
+| [HyperEVM](../chains/hyperevm.md) (999) | Uniswap v4 | `0xD6026B26e8e7A09c52AAc70d48388C7a1D8578EC` |
+| [Base](../chains/base.md) (8453) | Uniswap v4 | `0xC3F38F49DeBDe22CCe76e9Fa0a85E2a296f7F8eC` |
+| [Robinhood Chain](../chains/robinhood.md) (4663) | Uniswap v4 | `0xd16685868daECB1e067f300C4F297d493E8778EC` |
+| [Arbitrum](../chains/arbitrum.md) (42161) | Uniswap v4 | `0x7a80EE6eC6CE904aa5f668dC01B37A18Dc9738ec` |
+| [Avalanche](../chains/avalanche.md) (43114) | Uniswap v4 | `0x3d2E29AFdfba18ea79543578D0762348C51778ec` |
+| [Monad](../chains/monad.md) (143) | Uniswap v4 | `0x9C3b7A5F27404dE98FC695A9eAfDD8c444e6b8eC` |
+| [X Layer](../chains/xlayer.md) (196) | Uniswap v4 | `0x7a80EE6eC6CE904aa5f668dC01B37A18Dc9738ec` |
+| [MegaETH](../chains/megaeth.md) (4326) | Uniswap v4 | `0xb284E5987409B60cd3FC4f7B8D98AA9657AC38Ec` |
+| [Arc](../chains/arc.md) (5042) | Uniswap v4 | `0xd16685868daECB1e067f300C4F297d493E8778EC` |
 
-Explorer links are on the [Elysium](../chains/elysium.md) and [BNB Chain](../chains/bsc.md) pages. On every other chain the contracts are not deployed; the site's launch page shows the addresses they will have.
+Arc has the contracts but its launches are held. Ethereum, Stable, Solana and Tron have no Everleaf launch contracts (Solana launches go through Pump.fun). Explorer links are on each chain's page.
 
 ## Leaf Vault
 
-A smart-contract wallet whose only key is a tree of one-time, hash-based signatures. **Beta, unaudited, not deployed.** How it works: [Leaf Vault](../leaf-vault/README.md).
+A smart-contract wallet whose only key is a tree of one-time, hash-based signatures. **Beta, unaudited, live.** The factory is `0x8a59Bf08A900Cc93e2df97A2Ed43490f5aB96DaF` on Elysium, BNB Chain, HyperEVM, Base, Robinhood Chain, Arbitrum, Avalanche, Arc, Monad, X Layer, Stable and MegaETH. Vaults are open on ten of them ([/vault](https://everleaf-app.xyz/vault) shows which), with at most $500 per vault, enforced by the site and its relayer, not by the contract. How it works: [Leaf Vault](../leaf-vault/README.md).
 
 | Contract | What it does |
 | --- | --- |
@@ -76,7 +91,7 @@ All parameters are fixed: n = 32 bytes, w = 16, 67 chains (64 message digits, 3 
 
 ## LEAF and Funded Agents
 
-**Beta. Unaudited. Not deployed.** LEAF is not launched.
+**Beta. Unaudited.** LEAF is not launched. The Funded Agents contracts are deployed on Elysium, BNB Chain, HyperEVM, Base, Robinhood Chain, Arbitrum, Avalanche, Monad, X Layer and MegaETH and switched off: no tiers and every cap at zero, so they hold no money. Their addresses are on each chain's page on the site ([/docs/contracts](https://everleaf-app.xyz/docs/contracts)).
 
 | Contract | What it does |
 | --- | --- |
