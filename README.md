@@ -41,7 +41,7 @@ These are the docs of [everleaf-app.xyz](https://everleaf-app.xyz) in plain Mark
 
 ## Open source
 
-New repositories on [github.com/Everleafapp](https://github.com/Everleafapp). Each is beta or research; none is audited.
+New repositories on [github.com/Everleafapp](https://github.com/Everleafapp) ([overview](repos/README.md)). Each is beta or research; none is audited.
 
 - [leaf-account-starknet](repos/leaf-account-starknet.md): a Starknet account signed by hash-based one-time keys
 - [stark-reserves](repos/stark-reserves.md): STARK proofs of reserves, card float and vault totals, checked in the browser
