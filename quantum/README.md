@@ -5,7 +5,7 @@ Wallet keys on today's chains rest on elliptic curves. A large enough quantum co
 - [Quantum Exposure Scan](exposure-scan.md): whether an address has already shown its public key, chain by chain, and how much sits there.
 - [Post-quantum readiness](readiness.md): what each chain has published about moving to post-quantum signatures, with dated sources.
 
-And one thing to act with: the [Leaf Vault](../leaf-vault/README.md), a wallet whose keys rest on hashes instead of curves (beta, not live yet).
+And one thing to act with: the [Leaf Vault](../leaf-vault/README.md), a wallet whose keys rest on hashes instead of curves (live in beta on the EVM chains, $500 cap per vault, unaudited).
 
 ## Not today
 

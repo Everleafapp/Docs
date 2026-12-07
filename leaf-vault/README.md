@@ -1,6 +1,6 @@
 # Leaf Vault
 
-> **Beta, unaudited, not live yet.** No Leaf Vault factory is deployed on a public chain yet. When vaults open, each one takes deposits up to a cap ($500 at the start) until an outside audit is published. See [Audit status](audit.md).
+> **Live in beta, unaudited.** The Leaf Vault factory is deployed on twelve EVM chains (`0x8a59Bf08A900Cc93e2df97A2Ed43490f5aB96DaF`, the same address on each) and vaults are open on ten of them; [/vault](https://everleaf-app.xyz/vault) shows which. Each vault takes at most $500 per vault, enforced by the site and its relayer (not by the contract), until an outside audit is published. Solana and Bitcoin vaults are coming soon. See [Audit status](audit.md).
 
 A Leaf Vault is a smart-contract wallet whose only signer is a tree of one-time keys. The keys are built from a hash function, not from an elliptic curve, so the attack a quantum computer would use on wallet keys does not apply to them. **Every leaf signs once.**
 

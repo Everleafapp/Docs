@@ -13,7 +13,7 @@ Leafy is an AI trading agent that runs on your own computer. It watches coins as
 
 - [Safety: keys stay on your machine](safety.md)
 - [RPC failover](rpc-failover.md)
-- [Vault Mover](vault-mover.md) (beta, not live yet)
+- [Vault Mover](vault-mover.md) (beta)
 - [The phone remote](remote.md)
 
 ## What it is
@@ -78,7 +78,7 @@ Everything lives on your computer: `~/Library/Application Support/Everleaf` on a
 - **No Elysium trading engine.** The trader does not run on Elysium, and only paper-trades BNB Chain. This is a trader gap, not a contracts gap.
 - **No strategy has shown a repeatable edge.** Paper results on Solana are losses. There are no BNB Chain paper results yet.
 - **Live trading has never been run.** Real swaps, real launches, vault transfers and fee claims have only been tested against stand-ins. Each carries a "never used with real money" flag until its first real success on your machine.
-- **Vault Mover is not live**: it waits for the Leaf Vault factory to be deployed.
+- **Vault Mover sends nothing by default**: vault sending is switched off in this release until it has been run with real money; the factory itself is deployed.
 - **Windows and Linux** builds have not been run on real machines yet.
 - **Not notarized** by Apple, and no automatic updates.
 - Voice input (listening) is macOS-only for now; speaking works everywhere.

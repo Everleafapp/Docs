@@ -1,6 +1,6 @@
 # Vault Mover
 
-> **Beta, not live yet.** Moving opens when the Leaf Vault factory on a chain goes live. Until then the Vault Mover shows its plan and sends nothing. Leaf Vaults are unaudited; each takes at most $500 until an audit is published.
+> **Beta.** Moving happens only on chains where the site reports Leaf Vaults open ([/vault](https://everleaf-app.xyz/vault)), and only when vault sending is switched on in your Leafy build; otherwise the Vault Mover shows its plan and sends nothing. Leaf Vaults are unaudited; each takes at most $500 until an audit is published.
 
 The Vault Mover moves funds out of wallets whose public key is exposed, into your Leaf Vault, one chain at a time, after you approve each batch.
 
@@ -15,7 +15,7 @@ The answer is kept for 60 seconds. For any other address, use the [Quantum Expos
 
 ## Plan
 
-One batch per chain that has Leaf Vaults (Elysium and BNB Chain first), toward your vault on that chain:
+One batch per chain where Leaf Vaults are open, toward your vault on that chain:
 
 - Exposed wallets only, the largest first.
 - Tokens before the gas coin; the last part of the gas coin stays behind to pay the network fees.

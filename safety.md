@@ -4,9 +4,9 @@ Security, risks, terms and how to stay safe. Read this before you trade.
 
 ## Beta and unaudited
 
-- **The launch contracts** are deployed on Elysium and BNB Chain and verified on Sourcify. They have **no outside audit yet**.
-- **The Leaf Vault** is beta, unaudited and not deployed yet. When it opens, deposits are capped at $500 per vault until an audit is published.
-- **LEAF and Funded Agents** contracts are not deployed. LEAF is not launched.
+- **The launch contracts** are deployed on ten EVM chains (and Arc, where launches are held) and verified on Sourcify. They have **no outside audit yet**.
+- **The Leaf Vault** is live in beta and unaudited. Deposits are capped at $500 per vault, enforced by the site and its relayer (not by the contract), until an audit is published.
+- **Funded Agents** contracts are deployed and switched off: no tiers, every cap at zero, so they hold no money. LEAF is not launched.
 - **Leafy** has never run live trading. Its paper results so far are losses.
 
 ## Security

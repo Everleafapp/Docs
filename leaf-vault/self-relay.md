@@ -2,7 +2,7 @@
 
 Anyone can relay a Leaf Vault transaction. If the Everleaf site disappeared, your vault would still work.
 
-> Leaf Vaults are not live yet; the SDK and the export arrive with them.
+> Leaf Vaults are live in beta on the EVM chains. The verifier, the signer and the scheme are open source in [quantum-kit](https://github.com/Everleafapp/quantum-kit).
 
 ## How a relay works
 

@@ -38,4 +38,4 @@ Pump.fun's own trading fees apply, and Pump.fun pays the coin's creator fee out.
 
 ## The Leaf Vault relay fee
 
-A Leaf Vault cannot pay its own gas: every transaction still needs a normal sender. A relayer sends it, and the vault pays the relayer back from its own balance. At launch the vault repays the **real gas cost only**, with no markup, and never more than the most you signed for. Anyone can relay, so you can also send your own (see [Self-relay](../leaf-vault/self-relay.md)). Leaf Vaults are not live yet.
+A Leaf Vault cannot pay its own gas: every transaction still needs a normal sender. A relayer sends it, and the vault pays the relayer back from its own balance. At launch the vault repays the **real gas cost only**, with no markup, and never more than the most you signed for. Anyone can relay, so you can also send your own (see [Self-relay](../leaf-vault/self-relay.md)). Leaf Vaults are live in beta, with at most $500 per vault, enforced by the site and its relayer (not by the contract).
