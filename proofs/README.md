@@ -1,6 +1,6 @@
 # Reserves and proofs
 
-> **LEAF is not launched yet.** Until it is, the [Reserves page](https://everleaf-app.xyz/reserves) shows how LEAF will be counted and says "not launched yet". No proof is published yet.
+> **LEAF is not launched yet.** Until it is, the [Reserves page](https://everleaf-app.xyz/reserves) shows how LEAF will be counted and says "not launched yet". The proofs on that page run on **sample data** until they go live; you can verify them in your browser today.
 
 ## LEAF reserves
 
@@ -23,7 +23,11 @@ The custody account's LEAF balance on Solana (with the slot) and the mirror toke
 Proofs are published on the Reserves page as they are made, each with the proof file, its sha256 and the public verifier.
 
 - **Proof of reserves:** the LEAF supply on every other chain, added up, is no more than the LEAF held in the custody account on Solana, at stated blocks and slot.
+- **Card float:** the float held for the Leaf Card covers the sum of every card balance. Balances sit in a Merkle sum tree of salted leaves, each range-checked; each cardholder can check their own leaf with an inclusion file.
+- **Vault totals:** each published per-chain total of the Leaf Vaults is exactly the sum of that chain's vaults, each counted once.
 - **Agent performance** (for [Funded Agents](../funded/README.md)): an agent's trade list, kept private behind a commitment, met a profit target in a time window, never drew down more than a set limit, never lost more than a set limit in a UTC day, and has at least a set number of trades.
+
+The circuits, the command-line tool and the browser verifier are open source: [stark-reserves](../repos/stark-reserves.md). The page loads its WebAssembly verifier, so the check runs on your device, not on the server.
 
 ### Why STARKs
 
@@ -43,3 +47,5 @@ Proofs are published on the Reserves page as they are made, each with the proof 
 ### Status
 
 Beta, not audited. The circuits were written and tested in-house; no third party has reviewed them. Verification happens off chain (command line or browser); nothing is verified on chain yet.
+
+The proofs are **not zero-knowledge**: the prover has no zero-knowledge mode, so a proof can leak some information about the balances behind it. Balances are hidden by salted hashes in the commitments, not by the proof system. A Cairo version proved with S-two was measured as research; see the repository's `RESEARCH.md`.
