@@ -4,10 +4,10 @@ The [Launch](https://everleaf-app.xyz/launch) page follows the chain you are on.
 
 | Where | Status |
 | --- | --- |
-| Elysium | Live, on the Everleaf contracts, with one of [sixteen launch types](launch-types.md) |
+| Elysium, BNB Chain, HyperEVM, Base, Robinhood Chain, Arbitrum, Avalanche, Monad, X Layer, MegaETH | Live, on the Everleaf contracts, with one of [sixteen launch types](launch-types.md) |
 | Solana | Live, through Pump.fun |
-| BNB Chain | Coming soon: contracts deployed and verified, launches not switched on yet |
-| Every other chain except Tron | Coming soon, with the addresses the contracts will have |
+| Arc | Coming soon: contracts deployed, launches held |
+| Ethereum, Stable | Coming soon |
 | Tron | Trading only |
 
 Where the server has not switched a chain's launches on, the launch page says so and nothing can be sent.
@@ -16,12 +16,14 @@ Where the server has not switched a chain's launches on, the launch page says so
 - [Fees](fees.md): what a trade and a launch cost
 - [Claims](claims.md): fees that wait for an X or GitHub account
 
-## On Elysium
+## On the EVM chains
+
+The same steps on every chain where launches are live. Uniswap v4 everywhere, PancakeSwap Infinity on BNB Chain.
 
 1. **Choose the rule.** The launch type decides who gets the coin's share of every trade fee. It is written into the coin and can never change.
 2. **Write the charter.** Name, ticker, picture, description, links, and what the rule needs (a team's wallets, a treasury, an account, a destination chain).
 3. **Fees and first buy.** Pick the trade fee tier and the pair, and an optional first buy, which stops at 5% of the supply.
-4. **Pay and seal it.** Pay with HYPE from your Elysium wallet. One transaction makes the coin and its own pool, with the liquidity locked for good.
+4. **Pay and seal it.** Pay with the chain's own coin from your wallet on that chain (HYPE on Elysium, BNB on BNB Chain, and so on). One transaction makes the coin and its own pool, with the liquidity locked for good.
 
 ### How a coin trades
 
