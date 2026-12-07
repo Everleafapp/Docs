@@ -1,23 +1,23 @@
 # Chains
 
-Everleaf lists fifteen chains, Solana first. Every chain trades from the same account with its own gas coin. Launching opens chain by chain, once the Everleaf contracts are deployed and tested there.
+Everleaf lists fifteen chains, Solana first. Every chain trades from the same account with its own gas coin. Launching is live on Solana (through Pump.fun) and on ten EVM chains on the Everleaf contracts, deployed December 6, 2026 at the same addresses on every chain. The Leaf Vault factory is deployed on twelve EVM chains; [/vault](https://everleaf-app.xyz/vault) shows where vaults are open.
 
 | Chain | Gas coin | Launching |
 | --- | --- | --- |
 | [Solana](solana.md) | SOL | Live, through Pump.fun |
 | [Elysium](elysium.md) | HYPE | Live, on the Everleaf contracts |
-| [BNB Chain](bsc.md) | BNB | Coming soon (contracts deployed and verified; launches not switched on yet) |
-| [HyperEVM](hyperevm.md) | HYPE | Coming soon |
-| [Base](base.md) | ETH | Coming soon |
+| [BNB Chain](bsc.md) | BNB | Live, on the Everleaf contracts |
+| [HyperEVM](hyperevm.md) | HYPE | Live, on the Everleaf contracts |
+| [Base](base.md) | ETH | Live, on the Everleaf contracts |
 | [Ethereum](ethereum.md) | ETH | Coming soon |
-| [Robinhood Chain](robinhood.md) | ETH | Coming soon |
-| [Arbitrum](arbitrum.md) | ETH | Coming soon |
-| [Avalanche](avalanche.md) | AVAX | Coming soon |
-| [Arc](arc.md) | USDC | Coming soon |
-| [Monad](monad.md) | MON | Coming soon (after a rehearsal) |
-| [X Layer](xlayer.md) | OKB | Coming soon (after a rehearsal) |
+| [Robinhood Chain](robinhood.md) | ETH | Live, on the Everleaf contracts |
+| [Arbitrum](arbitrum.md) | ETH | Live, on the Everleaf contracts |
+| [Avalanche](avalanche.md) | AVAX | Live, on the Everleaf contracts |
+| [Arc](arc.md) | USDC | Coming soon (contracts deployed, launches held) |
+| [Monad](monad.md) | MON | Live, on the Everleaf contracts |
+| [X Layer](xlayer.md) | OKB | Live, on the Everleaf contracts |
 | [Stable](stable.md) | USDT0 | Coming soon (after a Uniswap v4 check) |
-| [MegaETH](megaeth.md) | ETH | Coming soon (after a Uniswap v4 check) |
+| [MegaETH](megaeth.md) | ETH | Live, on the Everleaf contracts |
 | [Tron](tron.md) | TRX | Trading only, no launches planned |
 
 [Public RPC endpoints for every chain](public-rpcs.md)

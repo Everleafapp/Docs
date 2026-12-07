@@ -24,7 +24,7 @@ Everleaf checks whether your wallet's key is exposed to a future quantum compute
 
 These are the docs of [everleaf-app.xyz](https://everleaf-app.xyz) in plain Markdown.
 
-> **Beta.** The launch contracts have no outside audit yet. The Leaf Vault is unaudited and not live yet. LEAF is not launched. Leafy has never run live trading. Dates on the roadmap are targets. Nothing here is financial advice.
+> **Beta.** The launch contracts have no outside audit yet. The Leaf Vault is live in beta on the EVM chains, unaudited, with a $500 cap per vault enforced by the site. LEAF is not launched. Leafy has never run live trading. Dates on the roadmap are targets. Nothing here is financial advice.
 
 ## Quantum
 
@@ -39,12 +39,22 @@ These are the docs of [everleaf-app.xyz](https://everleaf-app.xyz) in plain Mark
 - [Self-relay](leaf-vault/self-relay.md)
 - [Audit status](leaf-vault/audit.md)
 
+## Open source
+
+New repositories on [github.com/Everleafapp](https://github.com/Everleafapp). Each is beta or research; none is audited.
+
+- [leaf-account-starknet](repos/leaf-account-starknet.md): a Starknet account signed by hash-based one-time keys
+- [stark-reserves](repos/stark-reserves.md): STARK proofs of reserves, card float and vault totals, checked in the browser
+- [leaf-shield](repos/leaf-shield.md): research on a hash-based shielded pool with compliance rules
+- [pq-channel](repos/pq-channel.md): hybrid X25519 + ML-KEM-768 encryption
+- [quantum-move](repos/quantum-move.md): find exposed keys and plan the move, as unsigned transactions
+
 ## Leafy, the desktop agent (Mac, Windows, Linux)
 
 - [What it is and how to install it](agent/README.md)
 - [Safety: keys stay on your machine](agent/safety.md)
 - [RPC failover](agent/rpc-failover.md)
-- [Vault Mover](agent/vault-mover.md) (beta, not live yet)
+- [Vault Mover](agent/vault-mover.md) (beta, $500 cap per vault)
 - [The phone remote](agent/remote.md)
 
 ## Launching
@@ -62,18 +72,18 @@ These are the docs of [everleaf-app.xyz](https://everleaf-app.xyz) in plain Mark
 | --- | --- |
 | [Solana](chains/solana.md) | Live, through Pump.fun |
 | [Elysium](chains/elysium.md) | Live, on the Everleaf contracts |
-| [BNB Chain](chains/bsc.md) | Coming soon (contracts deployed) |
-| [HyperEVM](chains/hyperevm.md) | Coming soon |
-| [Base](chains/base.md) | Coming soon |
+| [BNB Chain](chains/bsc.md) | Live, on the Everleaf contracts |
+| [HyperEVM](chains/hyperevm.md) | Live, on the Everleaf contracts |
+| [Base](chains/base.md) | Live, on the Everleaf contracts |
 | [Ethereum](chains/ethereum.md) | Coming soon |
-| [Robinhood Chain](chains/robinhood.md) | Coming soon |
-| [Arbitrum](chains/arbitrum.md) | Coming soon |
-| [Avalanche](chains/avalanche.md) | Coming soon |
+| [Robinhood Chain](chains/robinhood.md) | Live, on the Everleaf contracts |
+| [Arbitrum](chains/arbitrum.md) | Live, on the Everleaf contracts |
+| [Avalanche](chains/avalanche.md) | Live, on the Everleaf contracts |
 | [Arc](chains/arc.md) | Coming soon |
-| [Monad](chains/monad.md) | Coming soon |
-| [X Layer](chains/xlayer.md) | Coming soon |
+| [Monad](chains/monad.md) | Live, on the Everleaf contracts |
+| [X Layer](chains/xlayer.md) | Live, on the Everleaf contracts |
 | [Stable](chains/stable.md) | Coming soon |
-| [MegaETH](chains/megaeth.md) | Coming soon |
+| [MegaETH](chains/megaeth.md) | Live, on the Everleaf contracts |
 | [Tron](chains/tron.md) | Trading only |
 
 [Public RPC endpoints for every chain](chains/public-rpcs.md), checked December 5, 2026.
