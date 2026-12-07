@@ -1,14 +1,14 @@
 # BNB Chain
 
-> **Launching: coming soon.** The Everleaf contracts are deployed and verified on BNB Chain; launches open on the site once they are switched on. Trading works today.
+> **Launching: live** on the Everleaf contracts. Beta, no outside audit yet.
 
 | | |
 | --- | --- |
 | Chain id | 56 |
 | Gas coin | BNB |
 | Explorer | [bscscan.com](https://bscscan.com) |
-| Launching | Coming soon (contracts deployed and verified; launches not switched on yet) |
-| Leaf Vault | First chains for vaults (not live yet) |
+| Launching | Live, on the Everleaf contracts |
+| Leaf Vault | Factory deployed; beta, $500 cap per vault, open chain by chain (see [/vault](https://everleaf-app.xyz/vault)) |
 
 ## Trading
 
@@ -16,19 +16,22 @@ Pick BNB Chain in the chain dropdown and Discover, the Seedbed (the launch feed)
 
 ## Launching
 
-The Everleaf contracts are deployed on BNB Chain (PancakeSwap Infinity) at the same factory address as Elysium, and verified on Sourcify. The launch page shows launches here as coming soon until they are switched on. See [Contracts](../contracts/README.md).
+A coin is made on the Everleaf contracts with one of [sixteen launch types](../launch/launch-types.md), on PancakeSwap Infinity. You pay with BNB from your BNB Chain wallet; one transaction makes the coin and its own pool, with the liquidity locked for good. See [Launching a coin](../launch/README.md).
 
 ### Contract addresses
 
 | Contract | Address |
 | --- | --- |
-| Factory | [`0xa2c7fC6DB0CE4727a442cb27D4D3565437e996D4`](https://bscscan.com/address/0xa2c7fC6DB0CE4727a442cb27D4D3565437e996D4) |
-| Router | [`0x8D470bC0E99CB76CbBBeDCA24a184b162B585E04`](https://bscscan.com/address/0x8D470bC0E99CB76CbBBeDCA24a184b162B585E04) |
-| Fee vault | [`0x6Ff9dc9AFEB658E0a333F381F24b62d78a2E9134`](https://bscscan.com/address/0x6Ff9dc9AFEB658E0a333F381F24b62d78a2E9134) |
-| Locker | [`0x1732E34dDa8F14191579B59B4c55c3363ad8661C`](https://bscscan.com/address/0x1732E34dDa8F14191579B59B4c55c3363ad8661C) |
-| Hook | [`0x5afCEd15aDAf75ca50ffB93C0fDa0b9a2Ccbc03E`](https://bscscan.com/address/0x5afCEd15aDAf75ca50ffB93C0fDa0b9a2Ccbc03E) |
+| Factory | [`0xD354eDE2C6975F090D5eb020aB29434976e79fb2`](https://bscscan.com/address/0xD354eDE2C6975F090D5eb020aB29434976e79fb2) |
+| Router | [`0x24351333a9CF6709Cc34Fb14C8095e24b41a1894`](https://bscscan.com/address/0x24351333a9CF6709Cc34Fb14C8095e24b41a1894) |
+| Fee vault | [`0x6104225FB05Df814560DcAfF9F45d95238864Bcc`](https://bscscan.com/address/0x6104225FB05Df814560DcAfF9F45d95238864Bcc) |
+| Locker | [`0x74b1703225901b8538c03F75201176159657D8FF`](https://bscscan.com/address/0x74b1703225901b8538c03F75201176159657D8FF) |
+| Hook | [`0x218B204709514802882292A21d315549A4BCb826`](https://bscscan.com/address/0x218B204709514802882292A21d315549A4BCb826) |
+| Escrow | [`0x90D3E9912f7AE23f37d8E4C3D7b9333083038b9F`](https://bscscan.com/address/0x90D3E9912f7AE23f37d8E4C3D7b9333083038b9F) |
+| Token deployer | [`0x17e92e9AfB389faA8Dd7eC601862D7825112bA61`](https://bscscan.com/address/0x17e92e9AfB389faA8Dd7eC601862D7825112bA61) |
+| Leaf Vault factory | [`0x8a59Bf08A900Cc93e2df97A2Ed43490f5aB96DaF`](https://bscscan.com/address/0x8a59Bf08A900Cc93e2df97A2Ed43490f5aB96DaF) |
 
-Deployed November 2026, source verified on Sourcify (exact match). No outside audit yet.
+Deployed December 6, 2026, source verified on Sourcify. No outside audit yet. The same addresses are used on every chain except the hook, which is per chain.
 
 ## Public RPC endpoints
 

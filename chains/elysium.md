@@ -8,7 +8,7 @@
 | Gas coin | HYPE |
 | Explorer | [elyscan.live](https://elyscan.live) |
 | Launching | Live, on the Everleaf contracts |
-| Leaf Vault | First chains for vaults (not live yet) |
+| Leaf Vault | Factory deployed; beta, $500 cap per vault, open chain by chain (see [/vault](https://everleaf-app.xyz/vault)) |
 
 ## Trading
 
@@ -26,13 +26,16 @@ Elysium is Kinetiq's Layer 2 for Hyperliquid.
 
 | Contract | Address |
 | --- | --- |
-| Factory | [`0xa2c7fC6DB0CE4727a442cb27D4D3565437e996D4`](https://elyscan.live/address/0xa2c7fC6DB0CE4727a442cb27D4D3565437e996D4) |
-| Router | [`0x8D470bC0E99CB76CbBBeDCA24a184b162B585E04`](https://elyscan.live/address/0x8D470bC0E99CB76CbBBeDCA24a184b162B585E04) |
-| Fee vault | [`0x6Ff9dc9AFEB658E0a333F381F24b62d78a2E9134`](https://elyscan.live/address/0x6Ff9dc9AFEB658E0a333F381F24b62d78a2E9134) |
-| Locker | [`0x1732E34dDa8F14191579B59B4c55c3363ad8661C`](https://elyscan.live/address/0x1732E34dDa8F14191579B59B4c55c3363ad8661C) |
-| Hook | [`0x1bfdA8EEBfA7fFF39e36c6797d9D1dbb7216f8ec`](https://elyscan.live/address/0x1bfdA8EEBfA7fFF39e36c6797d9D1dbb7216f8ec) |
+| Factory | [`0xD354eDE2C6975F090D5eb020aB29434976e79fb2`](https://elyscan.live/address/0xD354eDE2C6975F090D5eb020aB29434976e79fb2) |
+| Router | [`0x24351333a9CF6709Cc34Fb14C8095e24b41a1894`](https://elyscan.live/address/0x24351333a9CF6709Cc34Fb14C8095e24b41a1894) |
+| Fee vault | [`0x6104225FB05Df814560DcAfF9F45d95238864Bcc`](https://elyscan.live/address/0x6104225FB05Df814560DcAfF9F45d95238864Bcc) |
+| Locker | [`0x74b1703225901b8538c03F75201176159657D8FF`](https://elyscan.live/address/0x74b1703225901b8538c03F75201176159657D8FF) |
+| Hook | [`0xdD35a07b395Ae5cD8d417D22fc5E2b400143B8EC`](https://elyscan.live/address/0xdD35a07b395Ae5cD8d417D22fc5E2b400143B8EC) |
+| Escrow | [`0x90D3E9912f7AE23f37d8E4C3D7b9333083038b9F`](https://elyscan.live/address/0x90D3E9912f7AE23f37d8E4C3D7b9333083038b9F) |
+| Token deployer | [`0x17e92e9AfB389faA8Dd7eC601862D7825112bA61`](https://elyscan.live/address/0x17e92e9AfB389faA8Dd7eC601862D7825112bA61) |
+| Leaf Vault factory | [`0x8a59Bf08A900Cc93e2df97A2Ed43490f5aB96DaF`](https://elyscan.live/address/0x8a59Bf08A900Cc93e2df97A2Ed43490f5aB96DaF) |
 
-Deployed November 2026, source verified on Sourcify (exact match). No outside audit yet.
+Deployed December 6, 2026, source verified on Sourcify. No outside audit yet. The same addresses are used on every chain except the hook, which is per chain.
 
 ## Public RPC endpoints
 
