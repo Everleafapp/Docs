@@ -42,7 +42,7 @@ The circuits, the command-line tool and the browser verifier are open source: [s
 
 ### Security level
 
-32 FRI queries, blowup 8, 16 grinding bits, BLAKE3-256: about 111 bits of conjectured security under the standard FRI conjecture; verifiers reject anything below 100 bits. The proven bound is lower (about 63 bits); like common practice, the target is the conjectured level.
+Since stark-reserves 0.2.0 the proofs are sized for **proven** security: about 111 proven bits for the sample proofs (110 at the largest tree), recomputed from the parameters inside each proof, and the verifiers reject any proof below 100 proven bits. Version 0.1.0 targeted a conjectured figure whose underlying FRI conjecture was disproved in 2025–2026 (ePrint 2025/2046, 2026/782); its proven level was about 63 bits. Proven security makes proofs about twice as large.
 
 ### Status
 

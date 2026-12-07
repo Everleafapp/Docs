@@ -18,7 +18,7 @@ For the card float and vault totals, each user can check their own leaf is inclu
 
 ## Security level
 
-32 FRI queries, blowup 8, 16 grinding bits, BLAKE3 commitments, Rescue-Prime inside the circuit: about 111 bits of conjectured security; the verifier refuses anything below 100. The proven bound is about 63 bits. The hashes are believed to resist known quantum attacks; that is not the same as proven unbreakable.
+BLAKE3 commitments, Rescue-Prime inside the circuit. Since 0.2.0 the proofs carry about 111 bits of **proven** security (110 at the largest tree), and the verifier refuses anything below 100 proven bits. Version 0.1.0 relied on a conjectured figure (proven level about 63 bits); the conjecture behind it was disproved in 2025–2026. The hashes are believed to resist known quantum attacks; that is not the same as proven unbreakable.
 
 ## Measured
 

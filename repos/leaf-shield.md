@@ -15,7 +15,7 @@ A design and reference implementation of a shielded pool built only from hash fu
 
 ## The proof
 
-One proof spends two notes and makes two, with inputs equal to outputs plus the amount leaving the pool. Every value is range-checked below 2^49, so a "negative" output cannot mint money. 36 columns, 62 transition constraints, about 111 bits of conjectured security.
+One proof spends two notes and makes two, with inputs equal to outputs plus the amount leaving the pool. Every value is range-checked below 2^49, so a "negative" output cannot mint money. 36 columns, 62 transition constraints. Since 0.1.1 the verifier gates on proven security (at least 100 bits); see the repo's README for the measured table.
 
 Measured on an Intel Core i9-9980HK, December 7, 2026 (note tree and association set both depth 20): 44 ms to prove, 5.55 ms to verify, 47,865 bytes.
 
